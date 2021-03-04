@@ -22,3 +22,8 @@ $ echo 'export PATH="/usr/local/opt/php@7.2/bin:$PATH"' >> ~/.bash_profile // ad
 $ source ~/.bash_profile // reload .bash_profile to use the new settings immediatel
 
 
+***
+https://getgrav.org/blog/macos-bigsur-apache-multiple-php-versions
+HomeBrew and Mac stuff
+
+
